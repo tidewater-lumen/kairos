@@ -33,24 +33,24 @@
   <p>Goals, workouts, sets and any Strong export you import are typed or chosen by you and saved on your phone.</p>
 
   <h2>Ask and Coach (optional)</h2>
-  <p>Ask lets you question Claude, Anthropic's AI model, about your own data. Coach check-ins ask Claude for one suggestion at set times of day (up to four a day) and show it as a notification. Both only work if you add your own Claude API key and switch them on. Ask sends data only when you ask a question; Coach sends it at each check-in. Each request sends:</p>
+  <p>Ask lets you question Claude, Anthropic's AI model, about your own data. Coach keeps watch: about once an hour while you're awake, and after each new night of data, Claude reviews your summary, updates the widget, plans the day's training and sends a notification when it helps. Both only work if you add your own Claude API key; Coach can be switched off. Ask sends data only when you ask a question; Coach sends it at each review. Each request sends:</p>
   <ul>
-    <li>your question and the earlier messages in that conversation, or for Coach, the time of day, your food notes and recent suggestions;</li>
+    <li>your question and the earlier messages in that conversation, or for Coach, the time of day, your food notes, your usual sessions and recent suggestions;</li>
     <li>a text summary of your last 60 days: sleep, heart rate variability, resting heart rate, breathing rate, blood oxygen, weight, your workouts, your goals and Kairos's readiness call.</li>
   </ul>
   <p>The summary goes directly from your phone to Anthropic's Claude API over HTTPS and is handled under <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a> and its commercial terms. Your API key is stored encrypted on your phone, using a key held in the phone's secure hardware. To stop sharing, switch Coach check-ins off and remove the key in Ask settings. Movement-break reminders run on your phone and send nothing. Kairos keeps the conversation only while the app is open.</p>
 
   <h2>How your data is stored</h2>
-  <p>All data is stored in the app's private storage on your phone. Kairos has no servers, no user accounts and no cloud backup of its own. Data travels only between your phone and Google's Health API, and, when you use Ask or Coach check-ins, Anthropic's Claude API, over encrypted HTTPS connections. Sign-in is handled by Google Play services on your phone; Kairos never sees your Google password.</p>
+  <p>All data is stored in the app's private storage on your phone. Kairos has no servers, no user accounts and no cloud backup of its own. Data travels only between your phone and Google's Health API, and, when you use Ask or Coach, Anthropic's Claude API, over encrypted HTTPS connections. Sign-in is handled by Google Play services on your phone; Kairos never sees your Google password.</p>
 
   <h2>Sharing</h2>
-  <p>Kairos does not sell or rent your data, and shares it with no one except Anthropic, only when you use Ask or Coach check-ins, to give you an answer. It contains no advertising, no analytics and no third-party tracking.</p>
+  <p>Kairos does not sell or rent your data, and shares it with no one except Anthropic, only when you use Ask or Coach, to give you an answer. It contains no advertising, no analytics and no third-party tracking.</p>
 
   <h2>Google API Services User Data Policy</h2>
   <p>Kairos's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Specifically, Kairos:</p>
   <ul>
     <li>uses Google user data only to provide the features you see in the app;</li>
-    <li>does not transfer it to others, except to Anthropic when you use Ask or Coach check-ins, as needed to answer; to comply with law; or as part of a merger or sale with your consent;</li>
+    <li>does not transfer it to others, except to Anthropic when you use Ask or Coach, as needed to answer; to comply with law; or as part of a merger or sale with your consent;</li>
     <li>does not use it for advertising, and does not use it to train AI or machine learning models;</li>
     <li>does not allow humans to read it, except with your explicit consent, for security, to comply with law, or when the data is aggregated and anonymised.</li>
   </ul>
